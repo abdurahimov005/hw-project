@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+}
+body{
+    font-family:  "Montserrat", sans-serif;
+}
+.disp{
+    display: flex;
+    justify-content: space-between;
+}
+.wid{
+    max-width: 1200px;
+    margin: auto;
+}
+.alit{
+    display: flex;
+    align-items: center;
+}
+header{
+    border: 1px solid lightgray;
+    border-radius: 75px;
+    padding: 10px 30px;
+    background-color: white;
+}
+.hed{
+    padding: 10px 0px;
+    /* background-color: rgb(234, 233, 233); */
+}
+.con{
+    gap: 40px;
+}
+.pr{
+    font-size: 13px;
+    font-weight: 400;
+}
+.non{
+    outline: none;
+    border: none;
+}
+.btn{
+    width: 77px;
+    border-radius: 34px;
+    background-color: #38BFF2;
+    color: white;
+    padding: 10px 20px;
+}
+.disn{
+    display: none;
+}
+
+
+@media(max-width: 500px){
+    .disn{
+        display: block;
+    }
+    .con, .cnn{
+        display: none;
+    }
+    
+}
