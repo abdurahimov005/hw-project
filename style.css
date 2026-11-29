@@ -24,8 +24,6 @@ header{
 }
 .hed{
     padding: 10px 0px;
-    /* background-color: rgb(234, 233, 233); */
-    /* background-image: url(./Group\ 132.png); */
 }
 .con{
     gap: 40px;
@@ -33,6 +31,12 @@ header{
 .pr{
     font-size: 13px;
     font-weight: 400;
+}
+.txe{
+    font-size: 46px;
+    font-weight: 600;
+    width: 750px;
+    margin-bottom: 30px;
 }
 .non{
     outline: none;
@@ -86,7 +90,7 @@ header{
     background-color: #EAF2F5;
     display: flex;
     justify-content: space-around;
-    padding: 50px 0px;
+    /* padding-top: 30px; */
     border-radius: 48px;
 }
 .tx1{
@@ -126,6 +130,40 @@ header{
 .cl7{
     background-color: #AF93FF;
 }
+.boxs{
+    width: 230px;
+    border-radius: 30px;
+    padding: 40px 30px;
+    background-color: #EAF2F5;
+}
+.tx2{
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+.pr{
+    font-size: 13px;
+    font-weight: 400;
+    color: #22253B;
+}
+.pad{
+    padding: 100px 0px;
+}
+.txt1{
+    width: 620px;
+    font-size: 46px;
+    font-weight: 600;
+}
+.jusc{
+    display: flex;
+    justify-content: center;
+}
+.marg30{
+    margin-top: 30px;
+}
+.bx{
+    gap: 15px;
+}
 
 
 @media(max-width: 500px){
@@ -160,6 +198,7 @@ header{
         width: 90%;
         padding: 20px;
     }
+
     .tx1{
         display: none;
     }
@@ -170,8 +209,31 @@ header{
     .ack{
         font-size: 14px;
     }
-    .txt1{
+    .txt1, .txe{
         width: 90%;
+        font-size: 24px;
+        font-weight: 600;
+    }
+    .bx1{
+        flex-wrap: wrap;
+        width: 95%;
+    }
+    .bx{
+        gap: 8px;
+    }
+    .boxs{
+        width: 120px;
+        padding: 20px 28px;
+
+    }
+    .tp2{
+        margin-top: 10px;
+    }
+    .qaz{
+        display: flex;
+        justify-content: space-around;
+        width: 300px;
+        align-items: center;
     }
     
 }
