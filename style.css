@@ -25,6 +25,7 @@ header{
 .hed{
     padding: 10px 0px;
     /* background-color: rgb(234, 233, 233); */
+    /* background-image: url(./Group\ 132.png); */
 }
 .con{
     gap: 40px;
@@ -47,6 +48,36 @@ header{
 .disn{
     display: none;
 }
+.left{
+    width: 600px;
+}
+.txt{
+    font-size: 46px;
+    font-weight: 500;
+}
+.org{
+    color: #F15525;
+}
+.prg{
+    font-size: 16px;
+    font-weight: 400;
+    border-top: 1px solid lightgray;
+    width: 360px;
+    padding: 20px 0px;
+}
+.bt{
+    width: 320px;
+    border-radius: 82px;
+    background-color: #F15525;
+    color: white;
+    padding: 20px 40px;
+}
+.main{
+    padding: 80px 0px;
+}
+.tal{
+    text-align: center;
+}
 
 
 @media(max-width: 500px){
@@ -55,6 +86,24 @@ header{
     }
     .con, .cnn{
         display: none;
+    }
+    .main{
+        flex-direction: column;
+        width: 100%;
+    }
+    .txt{
+        font-size: 24px;
+        font-weight: 500;
+    }
+    .im1{
+        width: 210px;
+        padding: 30px 0px;
+    }
+    .left{
+        width: 90%;
+    }
+    .main{
+        padding: 30px 0px;
     }
     
 }
