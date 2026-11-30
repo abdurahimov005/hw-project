@@ -249,6 +249,86 @@ header{
 .dvv{
     display: none;
 }
+.gp1{
+    gap: 20px;
+}
+.wdt{
+    width: 420px;
+}
+.wdt2{
+    width: 300px;
+}
+.wdt3{
+    width: 430px;
+}
+.boxs3{
+    margin-top: 40px;
+}
+/* table{
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    width: 1100px;
+} */
+.mnn{
+    padding: 20px;
+}
+.xyz{
+    color: #38BFF2;
+    font-size: 16px;
+    font-weight: 700;
+}
+.gra{
+    background-color: #F3F3F3;
+    border-radius: 10px;
+}
+.main4{
+    border: 1px solid gray;
+    border-radius: 30px;
+    margin-top: 50px;
+    padding: 20px 50px;
+}
+.lss{
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.spp{
+    margin-right: 120px;
+}
+.sp1{
+    margin-left: 120px;
+}
+.spp1{
+    margin-right: 230px;
+}
+.spp2{
+    margin-right: 140px;
+}
+.spp3{
+    margin-right: 50px;
+}
+.spp4{
+    margin-right: 90px;
+}
+.spp5{
+    margin-right: 0px;
+}
+.sppl{
+    margin-left: 70px;
+}
+.lat{
+    margin-right: 250px;
+}
+.lat1{
+    margin-right: 260px;
+}
+.main5{
+    background-color: #EAF2F5;
+    border-radius: 30px;
+    gap: 20px;
+    padding: 50px 40px;
+}
 
 
 
@@ -363,5 +443,19 @@ header{
     .dvv1{
         display: none;
     }
-    
+    .asap{
+        display: none;
+    }
+    .tsw, .gp1{
+        flex-direction: column;
+        width: 90%;
+
+    }
+    .tsw{
+        padding: 20px;
+    }
+    .main5{
+        flex-direction: column;
+        gap: 20px;
+    }
 }
