@@ -329,7 +329,32 @@ header{
     gap: 20px;
     padding: 50px 40px;
 }
-
+.sp23{
+    color: #8E8E8E;
+    font-size: 16px;
+    font-weight: 400;
+}
+.clw{
+    width: 100px;
+}
+.rrp{
+    font-size: 13px;
+    font-weight: 400;
+    color: #8E8E8E;
+    
+}
+.main6{
+    border-bottom: 1px solid gray;
+    padding: 60px 0px;
+}
+.main7{
+    padding: 20px 0px;
+}
+.colr{
+    color: #38BFF2;
+    font-size: 16px;
+    font-weight: 400;
+}
 
 
 @media(max-width: 500px){
@@ -432,7 +457,8 @@ header{
     }
     .ins, .ins1{
         width: 90%;
-        padding: 20px;
+        padding: 15px;
+        margin-left: 5px;
     }
     .pp{
         width: 90%;
@@ -446,16 +472,27 @@ header{
     .asap{
         display: none;
     }
-    .tsw, .gp1{
+    .tsw, .main5, .gp1{
         flex-direction: column;
         width: 90%;
 
     }
+    .main4{
+        padding: 20px;
+        margin-left: 5px;
+    }
     .tsw{
         padding: 20px;
     }
-    .main5{
+     .main6, .main7{
         flex-direction: column;
         gap: 20px;
+        width: 90%;
+        align-items: center;
+    }
+    .main5{
+        padding: 10px;
+        align-items: center;
+        margin-left: 10px;
     }
 }
