@@ -24,6 +24,7 @@ header{
 }
 .hed{
     padding: 10px 0px;
+    /* background-image: url(./Group\ 132.png); */
 }
 .con{
     gap: 40px;
@@ -164,6 +165,64 @@ header{
 .bx{
     gap: 15px;
 }
+.im2{
+    position: relative;
+    bottom: 300px;
+    right: -35px;
+}
+.pr1{
+    font-size: 16px;
+    font-weight: 400;
+    color: #22253B;
+    margin-bottom: 30px;
+}
+.main2{
+    width: 700px;
+}
+.box1{
+    border: 1px solid lightgray;
+    padding: 30px 50px;
+    border-radius: 40px;
+}
+.txt2{
+    font-size: 77px;
+    font-weight: 700;
+    color: #38BFF2;
+}
+.txt3{
+    font-size: 22px;
+    font-weight: 600;
+    width: 280px;
+}
+.pr2{
+    font-size: 16px;
+    font-weight: 400;
+    color: #22253B;
+    width: 272px;
+}
+.cart{
+    border-left: 1px solid gray;
+    border-right: 1px solid gray;
+    padding: 0px 60px;
+}
+.bt1{
+    width: 280px;
+}
+.cart1{
+    width: 600px;
+    border-radius: 110px;
+    border: 1px solid lightgray;
+    padding: 10px;
+    margin-top: 30px;
+}
+.sp{
+    font-size: 16px;
+    font-weight: 600;
+    color: #22253B;
+    width: 280px;
+    text-align: left;
+}
+
 
 
 @media(max-width: 500px){
@@ -235,5 +294,33 @@ header{
         width: 300px;
         align-items: center;
     }
-    
+    .main2{
+        width: 90%;
+    }
+    .im3{
+        width: 300px;
+    }
+    .im2{
+        width: 50px;
+        margin-top: 180px;
+        margin-right: 90px;
+    }
+    .box1, .cart1{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .cart{
+        border: none;
+        padding: 20px 0px;
+        border-top: 1px solid lightgray;
+        border-bottom: 1px solid lightgray;
+    }
+    .main3{
+        width: 90%;
+        margin-top: -140px;
+    }
+    .cart1{
+        border-radius: 30px;
+        padding: 20px 10px;
+    }
 }
